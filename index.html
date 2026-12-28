@@ -22,18 +22,12 @@
     a { color: #8b5e3c; }
     hr { border: none; border-top: 1px solid #e0d0c0; margin: 2.5rem 0; }
     footer { font-size: 0.85rem; color: #aaa; text-align: center; margin-top: 3rem; }
-    .nav { font-size: 0.9rem; margin-bottom: 2rem; }
-    .nav a { margin-right: 1rem; }
   </style>
 </head>
 <body>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Ultimo aggiornamento: 17 maggio 2026</p>
-
-  <p class="nav">
-    <a href="terms.html">Termini di Servizio →</a>
-  </p>
+  <p class="updated">Versione 1.2 · Ultimo aggiornamento: 4 dicembre 2026</p>
 
   <p>
     Benvenuto in <strong>CoreBloom</strong> ("l'App"), sviluppata da <strong>Simone C.</strong> ("noi", "nostro").
@@ -45,24 +39,32 @@
   <p>CoreBloom è progettata per funzionare con il minimo indispensabile di dati. Nello specifico:</p>
   <ul>
     <li>
-      <strong>Dati salvati localmente sul dispositivo:</strong> le preferenze dell'utente (progressi,
-      esercizi completati, stato Premium) vengono salvate esclusivamente sul dispositivo tramite
-      archiviazione locale (AsyncStorage). Non vengono mai trasmessi a server esterni.
+      <strong>Dati salvati localmente sul dispositivo:</strong> le informazioni di profilo inserite
+      nell'App, le risposte all'autovalutazione, i progressi e le note degli esercizi, i dati relativi
+      a sintomi e peso, le foto dei progressi e le preferenze sono conservati sul dispositivo.
+      Le foto sono gestite nell'archivio locale dell'App.
     </li>
     <li>
       <strong>Notifiche push:</strong> se l'utente concede il permesso, l'App può inviare notifiche
       locali di promemoria. Non raccogliamo né condividiamo token di notifica con terze parti.
     </li>
     <li>
-      <strong>Acquisti in-app:</strong> gli acquisti (abbonamento mensile, annuale) vengono elaborati
-      interamente da Google Play Store o Apple App Store. Noi non riceviamo né conserviamo dati
-      di pagamento o carte di credito.
+      <strong>Acquisti in-app:</strong> gli abbonamenti vengono elaborati da Google Play Store o
+      Apple App Store. Noi non
+      riceviamo né conserviamo dati di pagamento o carte di credito.
+    </li>
+    <li>
+      <strong>Verifica facoltativa degli abbonamenti:</strong> se è configurato un servizio di
+      verifica ricevute, l'App invia a tale servizio il token d'acquisto, l'identificativo
+      dell'abbonamento e il package dell'App, affinché lo stato dell'abbonamento possa essere
+      verificato con Google Play. Questa funzione non è necessaria per l'uso offline dell'App;
+      non invia al servizio dati di profilo, sintomi, peso o foto né dati della carta di pagamento.
     </li>
   </ul>
 
   <h2>2. Dati NON raccolti</h2>
   <ul>
-    <li>Non raccogliamo nome, email o dati personali identificativi.</li>
+    <li>Non è richiesto creare un account né fornire un indirizzo email. Un nome inserito nell'App resta sul dispositivo.</li>
     <li>Non utilizziamo analytics di terze parti (es. Firebase Analytics, Mixpanel).</li>
     <li>Non utilizziamo cookie o tecnologie di tracciamento.</li>
     <li>Non vendiamo né condividiamo dati con terze parti a fini pubblicitari.</li>
@@ -81,6 +83,11 @@
       <strong>Expo (EAS)</strong> – la piattaforma usata per la distribuzione dell'App.
       Consulta la <a href="https://expo.dev/privacy" target="_blank">privacy policy di Expo</a>.
     </li>
+    <li>
+      <strong>Servizio di verifica ricevute (facoltativo)</strong> – se configurato, il servizio
+      server e Google Play elaborano il token d'acquisto e i dati dell'abbonamento necessari a
+      verificarne lo stato. L'App può continuare a funzionare senza questa verifica.
+    </li>
   </ul>
 
   <h2>4. Dati dei minori</h2>
@@ -92,9 +99,10 @@
 
   <h2>5. Sicurezza</h2>
   <p>
-    Poiché tutti i dati restano sul dispositivo dell'utente e non vengono trasmessi a server,
-    il rischio di violazioni esterne è minimo. Ti invitiamo comunque a proteggere il tuo
-    dispositivo con un codice di sblocco.
+    I dati di profilo e di progresso sono conservati localmente; i dati necessari alla verifica
+    dell'abbonamento possono essere trasmessi solo quando il servizio facoltativo è configurato.
+    Ti invitiamo a proteggere il dispositivo con un codice di sblocco e a usare la funzione
+    "Resetta tutti i progressi" prima di cedere il dispositivo.
   </p>
 
   <h2>6. Modifiche a questa Privacy Policy</h2>
@@ -112,7 +120,6 @@
   <hr />
 
   <p>
-    Consulta anche i nostri <a href="terms.html">Termini di Servizio</a>.<br />
     <em>
       Questa Privacy Policy si applica all'App CoreBloom (package <code>com.corebloom.app</code>)
       disponibile su Google Play Store e Apple App Store.
